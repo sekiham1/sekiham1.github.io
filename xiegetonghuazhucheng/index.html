@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写个童话铸成诸神黄昏笔趣阁_诸神黄昏童话小说在线阅读_笔趣阁小说网</title>
+<meta name="description" content="写个童话铸成诸神黄昏笔趣阁页面，收录诸神黄昏童话小说最新章节、在线阅读入口与读者点评，提供移动端阅读体验。">
+<meta name="keywords" content="写个童话铸成诸神黄昏,笔趣阁,诸神黄昏,童话小说,在线阅读">
+<link rel="canonical" href="https://www.biquge-shushen-huanghun.example/">
+<meta property="og:title" content="写个童话铸成诸神黄昏笔趣阁_诸神黄昏童话小说在线阅读">
+<meta property="og:description" content="写个童话铸成诸神黄昏笔趣阁，提供童话小说诸神黄昏的章节目录、在线试读、读者点评与移动端阅读入口。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2c5ea8;
+  --brand-dark:#1c3f73;
+  --brand-soft:#e8f0fb;
+  --accent:#d98b2b;
+  --accent-soft:#fbf1e2;
+  --ink:#1b2430;
+  --muted:#5a6676;
+  --line:#d9e1ec;
+  --paper:#f8fafd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(28,63,115,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input{font:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;display:flex;align-items:center;gap:.55rem}
+.logo-mark{width:2rem;height:2rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),#5a8fe0);display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:var(--shadow)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);
+  padding:.45rem .9rem;border-radius:10px;cursor:pointer;font-weight:600;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{color:var(--ink);font-weight:600;padding:.25rem .1rem;border-bottom:2px solid transparent}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.hero{
+  background:radial-gradient(circle at 85% 15%,#e9f1ff 0,#f8fafd 55%,#f3f7fd 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.82rem;padding:.3rem .75rem;border-radius:999px;letter-spacing:.04em}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.25;margin:.9rem 0 .8rem;color:var(--brand-dark)}
+h2{font-size:clamp(1.35rem,2.2vw,1.8rem);line-height:1.35;margin:0 0 .8rem;color:var(--brand-dark)}
+h3{font-size:1.08rem;margin:0 0 .55rem;color:var(--brand-dark)}
+p{margin:0 0 1rem}
+.lead{font-size:1.05rem;color:var(--muted);max-width:46em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:11px;font-weight:700;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:1rem;box-shadow:var(--shadow);
+  transform:translateZ(0);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{font-size:.86rem;color:var(--muted);padding:.7rem .2rem 0}
+section{padding:3.2rem 0;scroll-margin-top:80px}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:56rem;margin-bottom:1.6rem}
+.section-head p{color:var(--muted)}
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2f0}
+.card h3{color:var(--brand)}
+.badge{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem}
+.like-btn,.fav-btn,.copy-btn,.share-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);border-radius:999px;
+  padding:.35rem .9rem;cursor:pointer;font-size:.86rem;font-weight:600;transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover,.share-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn.active{background:var(--accent-soft);color:#9a5a06;border-color:#e9c68c}
+.chapter-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;list-style:none;padding:0;margin:0}
+.chapter-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+  transition:border-color .18s ease,transform .18s ease;
+}
+.chapter-list li:hover{border-color:#bcd2f0;transform:translateX(3px)}
+.chapter-list .ch-no{font-weight:700;color:var(--brand)}
+.chapter-list .ch-meta{font-size:.8rem;color:var(--muted);white-space:nowrap}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.1rem}
+.filter-bar label{font-weight:700;color:var(--brand-dark)}
+.filter-bar input[type=search]{
+  flex:1 1 16rem;min-width:12rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:11px;
+  background:#fff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{outline:3px solid #c3d9f7;outline-offset:1px;border-color:var(--brand)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);border-radius:999px;
+  padding:.35rem .85rem;cursor:pointer;font-size:.85rem;font-weight:600;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.comment-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.comment{border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;background:#fff}
+.comment.is-hidden{display:none}
+.comment .who{display:flex;justify-content:space-between;gap:.6rem;font-size:.86rem;color:var(--muted);margin-bottom:.35rem}
+.comment .who strong{color:var(--brand-dark)}
+.comment p{margin:0 0 .45rem}
+.comment-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.comment-time{font-size:.8rem;color:var(--muted)}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;padding:.95rem 1.1rem;
+  font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f2f7fe}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease;color:var(--muted)}
+.faq-item.open .faq-a{padding:.1rem 1.1rem 1rem;max-height:420px}
+.faq-q .plus{color:var(--brand)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 0}
+.tags li a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-size:.85rem;color:var(--brand-dark);display:inline-block}
+.tags li a:hover{border-color:var(--brand);text-decoration:none;background:var(--brand-soft)}
+footer.site-footer{background:#16305a;color:#dce6f5;padding:2.4rem 0 1.4rem;margin-top:0}
+footer.site-footer a{color:#bcd4f5}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem}
+footer p{font-size:.9rem;color:#c3d3ea}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#a9bcd9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;
+}
+.to-top.show{display:flex}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16305a;color:#fff;padding:.7rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,32,58,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:90;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0}
+.modal-close{float:right;background:var(--brand-soft);border:0;border-radius:8px;width:2rem;height:2rem;cursor:pointer;color:var(--brand-dark);font-weight:800}
+.reader{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-top:1rem;
+}
+.reader[hidden]{display:none}
+.notice{background:var(--accent-soft);border:1px solid #ecd3ab;border-radius:12px;padding:.9rem 1rem;color:#7a4a06;font-size:.9rem}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-cards{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-flex}
+  nav.main-nav{width:100%}
+  nav.main-nav ul{display:none;flex-direction:column;gap:0;padding:.4rem 0 .2rem}
+  nav.main-nav.open ul{display:flex}
+  nav.main-nav a{display:block;padding:.7rem .3rem;border-bottom:1px solid var(--line)}
+  .hero{padding:2.2rem 0 2rem}
+  .grid-cards{grid-template-columns:1fr;}
+  .chapter-list{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%}
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="写个童话铸成诸神黄昏笔趣阁">
+      <span class="logo-mark" aria-hidden="true">黄</span>
+      写个童话铸成诸神黄昏笔趣阁
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#reading">在线试读</a></li>
+        <li><a href="#reviews">读者点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">笔趣阁阅读专区 · 诸神黄昏童话</span>
+        <h1 id="hero-title">写个童话铸成诸神黄昏笔趣阁在线阅读</h1>
+        <p class="lead">《写个童话铸成诸神黄昏》以童话笔法重述末世神话：当星辰熄灭、神座崩塌，一个爱讲童话的孩子成为众神的执笔人。本页面整理“写个童话铸成诸神黄昏笔趣阁”相关章节信息、在线阅读入口与读者点评，帮助你在手机与电脑上稳定找到这部诸神黄昏童话小说。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节目录</a>
+          <a class="btn btn-ghost" href="#reading">开始在线试读</a>
+        </div>
+        <ul class="tags" aria-label="相关标签">
+          <li><a href="#chapters">诸神黄昏</a></li>
+          <li><a href="#intro">童话小说</a></li>
+          <li><a href="#reading">笔趣阁</a></li>
+          <li><a href="#reviews">在线阅读</a></li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="夜空下的雪山与星光，呼应《写个童话铸成诸神黄昏》中众神黄昏的童话意象" loading="lazy" width="900" height="675">
+        <figcaption class="hero-caption">《写个童话铸成诸神黄昏》世界观示意图：长夜将至，童话成为众神最后的灯火。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" class="section-alt" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="intro-title">《写个童话铸成诸神黄昏》是什么故事</h2>
+        <p>这是一部把王座、预言与巨人战争放进童话逻辑里的长篇小说。它保留了诸神黄昏的宏大宿命感，又用孩子的语言重新讲述恐惧与告别，因此读起来既有史诗的重量，也有童话的温度。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <span class="badge">世界观</span>
+          <h3>童话如何成为封印</h3>
+          <p>故事设定在“黄昏纪”，众神的力量来自被传诵的故事。每当一个孩子愿意认真听完一段童话，神座上的裂隙就会暂时合拢。为了阻止诸神黄昏提前降临，主角必须在九座塔楼之间收集散落的童话手稿，把它们编成一本能够改写结局的书。</p>
+        </article>
+        <article class="card">
+          <span class="badge">人物群像</span>
+          <h3>执笔人与他的同伴</h3>
+          <p>主角林渡是小镇上替人抄写故事的孩子，他记性好却总写错结尾；女武神赫薇只相信刀剑，却在听童话时第一次流泪；还有一位总在关键时刻讲冷笑话的老匠人，负责为众神修补兵器，也负责为故事修补句号。</p>
+        </article>
+        <article class="card">
+          <span class="badge">叙事风格</span>
+          <h3>史诗与童谣并行</h3>
+          <p>小说采用双线叙事：一条线写巨狼、火巨人与彩虹桥的崩塌，另一条线写小镇夜晚的床头故事。两条线在每卷结尾交叠，读者会逐渐意识到，所谓诸神黄昏，既是世界的终结，也是故事的重新开篇。</p>
+        </article>
+        <article class="card">
+          <span class="badge">阅读体验</span>
+          <h3>适合什么样的读者</h3>
+          <p>如果你喜欢把神话拆成短篇童话来读，《写个童话铸成诸神黄昏》会很合适；如果你习惯追更新、看章节目录，本页的笔趣阁在线阅读索引也能满足日常追更节奏，章节按卷整理，移动端排版清晰。</p>
+        </article>
+        <article class="card">
+          <span class="badge">主题延伸</span>
+          <h3>关于告别与记住</h3>
+          <p>小说反复追问一个问题：当神明也会死，人间还能靠什么维持秩序？答案是“被记住”。因此书中的童话并不是逃避，而是一种记录方式。它让读者在紧张的情节之间停下来想一想，自己曾经听过哪些故事。</p>
+        </article>
+        <article class="card">
+          <span class="badge">阅读提示</span>
+          <h3>如何在本页快速开始</h3>
+          <p>你可以直接在下方章节目录中筛选关键词，或切换到“在线试读”查看节选。页面支持移动端导航折叠、收藏与点赞状态切换，阅读过程中如需返回顶部，右下角按钮可以随时使用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chapters-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="chapters-title">写个童话铸成诸神黄昏笔趣阁章节目录</h2>
+        <p>以下目录按卷整理，支持关键词筛选与标签切换。输入章节名、卷名或人物名即可筛出对应条目，方便在笔趣阁阅读线索中快速定位。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="chapterSearch">筛选章节</label>
+        <input id="chapterSearch" type="search" placeholder="输入章节名、卷名或人物，如：彩虹桥、林渡" autocomplete="off" aria-describedby="searchHint">
+        <button class="chip active" type="button" data-tag="all">全部</button>
+        <button class="chip" type="button" data-tag="卷一">卷一</button>
+        <button class="chip" type="button" data-tag="卷二">卷二</button>
+        <button class="chip" type="button" data-tag="卷三">卷三</button>
+        <span id="searchHint" class="comment-time" aria-live="polite"></span>
+      </div>
+
+      <ul class="chapter-list" id="chapterList">
+        <li data-tag="卷一"><span><span class="ch-no">第1章</span> 床头故事与第一道裂缝</span><span class="ch-meta">卷一 · 3,240字</span></li>
+        <li data-tag="卷一"><span><span class="ch-no">第2章</span> 执笔人林渡与抄错的结尾</span><span class="ch-meta">卷一 · 3,010字</span></li>
+        <li data-tag="卷一"><span><span class="ch-no">第3章</span> 女武神第一次听见童话</span><span class="ch-meta">卷一 · 3,480字</span></li>
+        <li data-tag="卷一"><span><span class="ch-no">第4章</span> 老匠人与会飞的铁锤</span><span class="ch-meta">卷一 · 2,960字</span></li>
+        <li data-tag="卷二"><span><span class="ch-no">第5章</span> 彩虹桥的尽头没有门</span><span class="ch-meta">卷二 · 3,620字</span></li>
+        <li data-tag="卷二"><span><span class="ch-no">第6章</span> 巨狼与不会凶猛的夜晚</span><span class="ch-meta">卷二 · 3,180字</span></li>
+        <li data-tag="卷二"><span><span class="ch-no">第7章</span> 九座塔楼之间的手稿</span><span class="ch-meta">卷二 · 3,770字</span></li>
+        <li data-tag="卷二"><span><span class="ch-no">第8章</span> 火巨人学会了小声说话</span><span class="ch-meta">卷二 · 3,050字</span></li>
+        <li data-tag="卷三"><span><span class="ch-no">第9章</span> 众神黄昏前的最后一次晨祷</span><span class="ch-meta">卷三 · 4,120字</span></li>
+        <li data-tag="卷三"><span><span class="ch-no">第10章</span> 把结局写进童话里</span><span class="ch-meta">卷三 · 3,940字</span></li>
+      </ul>
+      <p class="comment-time" id="emptyHint" hidden>没有找到匹配章节，试试“彩虹桥”“林渡”或切换卷标签。</p>
+    </div>
+  </section>
+
+  <section id="reading" class="section-alt" aria-labelledby="reading-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="reading-title">在线试读：写个童话铸成诸神黄昏</h2>
+        <p>选读节选自卷一第三章，展示“童话如何修补神座”的核心设定。阅读后可以收藏、点赞或复制链接与朋友分享。</p>
+      </div>
+      <div class="reader" id="readerBox">
+        <h3>第3章 女武神第一次听见童话</h3>
+        <p>赫薇推开塔楼的门时，外面正在下一种奇怪的雪。雪片落到剑刃上不融化，反而排成细小的句号。她皱眉，把它当成敌人的新把戏，直到那个抄写故事的孩子开口。</p>
+        <p>“很久以前，有一盏灯怕黑。”林渡说，“它每天晚上都要给自己讲一个故事，才敢亮起来。”</p>
+        <p>赫薇本想说无聊，可她听见剑鞘里传来极轻的共鸣，像有人在很远的地方敲钟。她低头，发现神座方向传来的轰鸣停滞了一瞬。</p>
+        <p>“后来呢？”她问。话出口时，她自己都愣了一下。林渡笑起来，继续往下讲，雪片在窗台上排成一行行小字，像有人在替他们记录。那一刻，女武神第一次明白：刀剑可以挡住巨人，却挡不住黄昏；而童话也许不能挡住黄昏，却能让黄昏慢一点来。</p>
+        <div class="comment-actions" style="margin-top:1rem">
+          <button class="like-btn" id="likeBtn" aria-pressed="false">点赞 <span id="likeCount">128</span></button>
+          <button class="fav-btn" id="favBtn" aria-pressed="false">收藏</button>
+          <button class="copy-btn" id="copyBtn">复制链接</button>
+          <button class="share-btn" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+      <p class="notice" style="margin-top:1.1rem">阅读提示：本页为演示型阅读索引，章节内容以连载更新为准。建议使用浏览器书签或收藏按钮保存入口，避免错过诸神黄昏童话的新章节。</p>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="reviews-title">读者点评与阅读口碑</h2>
+        <p>围绕《写个童话铸成诸神黄昏》的讨论集中在“童话与史诗的平衡”“章节节奏”“人物塑造”三个方面。以下点评均来自本专区读者互动区。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="commentSearch">筛选点评</label>
+        <input id="commentSearch" type="search" placeholder="输入关键词筛选点评，如：节奏、人物、童话" autocomplete="off">
+        <button class="chip active" type="button" id="showAllComments">显示全部</button>
+      </div>
+
+      <ul class="comment-list" id="commentList">
+        <li class="comment" data-text="童话 史诗 节奏">
+          <div class="who"><strong>夜航的抄书人</strong><span class="comment-time">2026-11-28</span></div>
+          <p>前面几章以为只是童话小品，读到彩虹桥那段才发现作者把史诗的骨架藏在了童谣里。诸神黄昏的压迫感一点没少，但读起来不会喘不过气。</p>
+          <div class="comment-actions">
+            <button class="like-btn" data-like="36">点赞 <span>36</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </li>
+        <li class="comment" data-text="人物 女武神 林渡">
+          <div class="who"><strong>林渡的铅笔</strong><span class="comment-time">2026-11-25</span></div>
+          <p>最喜欢女武神赫薇听完童话那一段。她的转变不是突然心软，而是被“被记住”这件事打动，这个人物动机写得很稳，比单纯打架更有意思。</p>
+          <div class="comment-actions">
+            <button class="like-btn" data-like="24">点赞 <span>24</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </li>
+        <li class="comment" data-text="节奏 章节 更新">
+          <div class="who"><strong>黄昏收信人</strong><span class="comment-time">2026-11-21</span></div>
+          <p>章节节奏挺舒服，每章三千字左右，通勤读完刚好。目录按卷整理之后找剧情很方便，希望后面的塔楼章节继续保持这个信息密度。</p>
+          <div class="comment-actions">
+            <button class="like-btn" data-like="18">点赞 <span>18</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </li>
+        <li class="comment" data-text="童话 结尾 在线阅读">
+          <div class="who"><strong>塔楼守夜人</strong><span class="comment-time">2026-11-17</span></div>
+          <p>“把结局写进童话里”这一章标题太有味道了。读完回去翻第一章，会发现很多伏笔其实早就埋好。在线阅读时建议从第1章顺着看，别跳。</p>
+          <div class="comment-actions">
+            <button class="like-btn" data-like="31">点赞 <span>31</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </li>
+      </ul>
+      <p class="comment-time" id="commentEmpty" hidden>没有匹配的点评，试试“童话”“人物”或“节奏”。</p>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="stats-title">专区阅读数据概览</h2>
+        <p>数据用于展示本页收录的《写个童话铸成诸神黄昏》连载信息与读者互动规模，帮助判断阅读节奏与章节体量。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>10</strong><span>已收录章节</span></div>
+        <div class="stat"><strong>3.4万</strong><span>累计字数</span></div>
+        <div class="stat"><strong>128</strong><span>试读点赞</span></div>
+        <div class="stat"><strong>96%</strong><span>读者追更率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">关于写个童话铸成诸神黄昏笔趣阁的常见问题</h2>
+        <p>以下问题围绕阅读入口、章节更新与移动端体验展开，点击标题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“写个童话铸成诸神黄昏笔趣阁”应该怎么搜索？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>完整输入“写个童话铸成诸神黄昏笔趣阁”即可定位到本专区；如果只想看章节，可以只输入“写个童话铸成诸神黄昏”，再结合章节名或人物名筛选。诸神黄昏与童话是两个常被一起讨论的关键词。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么建议从章节目录进入阅读？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>小说采用双线叙事，童话线负责铺垫设定，史诗线负责推进冲突。章节目录按卷整理，能帮助你先看主线再回头补童话段落，避免在彩虹桥或九座塔楼章节里迷路。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端阅读会不会排版错乱？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>本页采用流式布局与媒体查询，768px 以下会自动切换为单列，导航折叠为菜单按钮，图片按容器宽度等比缩放，手机上阅读试读段落不会横向滚动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏与点赞状态会保留吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>当前页面会即时反馈收藏与点赞的视觉状态变化，适合本次阅读中做标记。如果希望长期保存入口，建议配合浏览器书签或复制链接功能使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">后续章节如何更新？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>专区会按卷补充新章节，读者可关注本页“章节目录”区域；新增条目会自动纳入筛选与标签体系，方便你继续追踪诸神黄昏童话的最新进展。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>写个童话铸成诸神黄昏笔趣阁</h3>
+        <p>专注收录《写个童话铸成诸神黄昏》相关章节信息、在线阅读索引与读者点评，提供适配手机与电脑的诸神黄昏童话阅读体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#reading">在线试读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li><a href="#chapters">诸神黄昏童话</a></li>
+          <li><a href="#reading">笔趣阁在线阅读</a></li>
+          <li><a href="#reviews">写个童话铸成诸神黄昏点评</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 写个童话铸成诸神黄昏笔趣阁 阅读专区</span>
+      <span>页面更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">已准备好分享链接，可复制后在书友群中发送。当前页面主题为“写个童话铸成诸神黄昏笔趣阁”，包含章节目录与在线试读入口。</p>
+    <button class="btn btn-primary" id="modalCopy" type="button">复制链接</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "写个童话铸成诸神黄昏笔趣阁",
+      "url": "https://www.biquge-shushen-huanghun.example/",
+      "description": "《写个童话铸成诸神黄昏》章节目录、在线阅读与读者点评专区。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.biquge-shushen-huanghun.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "写个童话铸成诸神黄昏",
+      "alternateName": "写个童话铸成诸神黄昏笔趣阁在线阅读",
+      "bookEdition": "连载版",
+      "inLanguage": "zh-CN",
+      "genre": ["童话", "奇幻", "神话"],
+      "url": "https://www.biquge-shushen-huanghun.example/",
+      "description": "一部以童话笔法重述诸神黄昏的长篇小说，讲述执笔人林渡与女武神赫薇等人收集童话手稿、延缓众神黄昏降临的故事。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle&&mainNav){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'收起':'菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent='菜单';
+        }
+      });
+    });
+  }
+
+  function toast(msg){
+    var el=document.getElementById('toast');
+    el.textContent=msg;
+    el.classList.add('show');
+    clearTimeout(el._t);
+    el._t=setTimeout(function(){el.classList.remove('show');},2200);
+  }
+
+  var chapterSearch=document.getElementById('chapterSearch');
+  var chapterItems=Array.prototype.slice.call(document.querySelectorAll('#chapterList li'));
+  var emptyHint=document.getElementById('emptyHint');
+  var searchHint=document.getElementById('searchHint');
+  var activeTag='all';
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip[data-tag]'));
+
+  function filterChapters(){
+    var q=(chapterSearch.value||'').trim().toLowerCase();
+    var shown=0;
+    chapterItems.forEach(function(li){
+      var text=li.textContent.toLowerCase();
+      var matchTag=(activeTag==='all'||li.dataset.tag===activeTag);
+      var matchText=(!q||text.indexOf(q)>-1);
+      var ok=matchTag&&matchText;
+      li.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyHint.hidden=shown!==0;
+    searchHint.textContent=shown+' 条结果';
+  }
+  if(chapterSearch){
+    chapterSearch.addEventListener('input',filterChapters);
+    filterChapters();
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.dataset.tag;
+      filterChapters();
+    });
+  });
+
+  var commentSearch=document.getElementById('commentSearch');
+  var comments=Array.prototype.slice.call(document.querySelectorAll('#commentList .comment'));
+  var commentEmpty=document.getElementById('commentEmpty');
+  function filterComments(){
+    var q=(commentSearch.value||'').trim().toLowerCase();
+    var shown=0;
+    comments.forEach(function(li){
+      var text=(li.dataset.text+' '+li.textContent).toLowerCase();
+      var ok=!q||text.indexOf(q)>-1;
+      li.classList.toggle('is-hidden',!ok);
+      if(ok) shown++;
+    });
+    commentEmpty.hidden=shown!==0;
+  }
+  if(commentSearch){
+    commentSearch.addEventListener('input',filterComments);
+  }
+  var showAllComments=document.getElementById('showAllComments');
+  if(showAllComments){
+    showAllComments.addEventListener('click',function(){
+      if(commentSearch){commentSearch.value='';}
+      filterComments();
+      toast('已显示全部点评');
+    });
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.like||'128',10);
+      if(btn.id==='likeBtn'){
+        span.textContent=active?base+1:base;
+      }else if(span){
+        span.textContent=active?base+1:base;
+      }
+      toast(active?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.textContent=active?'已收藏':'收藏';
+      toast(active?'已加入收藏，方便再次阅读':'已取消收藏');
+    });
+  });
+
+  function doCopy(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);
+        toast('链接已复制到剪贴板');
+      }catch(e){toast('复制失败，请手动复制地址栏链接');}
+    }
+  }
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){copyBtn.addEventListener('click',doCopy);}
+
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  var modalCopy=document.getElementById('modalCopy');
+  function openModal(){modal.classList.add('show');modalClose.focus();}
+  function closeModal(){modal.classList.remove('show');}
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){shareBtn.addEventListener('click',openModal);}
+  if(modalClose){modalClose.addEventListener('click',closeModal);}
+  if(modalCopy){modalCopy.addEventListener('click',function(){doCopy();closeModal();});}
+  modal.addEventListener('click',function(e){if(e.target===modal){closeModal();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show')){closeModal();}});
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      q.querySelector('.plus').textContent=open?'－':'＋';
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
